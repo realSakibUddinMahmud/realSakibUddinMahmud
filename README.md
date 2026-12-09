@@ -1,34 +1,34 @@
-# Hi, I'm Sakib Uddin Mahamud 👋
+# Hi, I'm Sakib Uddin Mahamud (Sakib Mahmud) 👋
 
-**Full-Stack & Applied AI Systems Engineer** based in Dhaka, Bangladesh (Open to Global Remote Roles & Agency Sprints)  
-Co-Author @ *International Journal of Medical Informatics* (IJMEDI Submission, 2026) · Former Research & Teaching Assistant @ North South University
+**CEO at [Octellio](https://octellio.com) · Full-Stack & Applied AI Systems Engineer** based in Dhaka, Bangladesh (Open to Global Remote Roles & Engineering Sprints)  
+Researcher @ **North South University Cyber Security Center** ([Jachai.ai](https://jachai.space)) · Medical AI Co-Author (*IJMEDI* Submission, 2026) · Former RA & TA @ North South University
 
-- 🔭 Shipping **Next.js / TypeScript / PostgreSQL-Supabase ERPs**, **LiveKit + OpenAI Realtime Voice AI Agents**, **Docker + n8n/Python Automation Pipelines**, and **Laravel Production Platforms**
-- 📄 **Live Production Platforms:** [shikkhabritti.com](https://shikkhabritti.com/) · [hridoyabangladesh.net](https://hridoyabangladesh.net/) · [fd-safety-providers.vercel.app](https://fd-safety-providers.vercel.app/)
-- 📫 Reach me: **sakibuddinmahmud@gmail.com** · [LinkedIn](https://www.linkedin.com/in/sakib-mahamud-71bb57148/) · [X (@WhoSakibMahmud)](https://x.com/WhoSakibMahmud)
+- 🌐 **Official Portfolio & CV:** [sakibmahmud.site](https://sakibmahmud.site)
+- 🏢 **Company:** CEO at [Octellio](https://octellio.com) — Vertical ERPs, Voice AI Agents, n8n Pipelines & Export Web Platforms
+- 📫 **Reach me:** **sakibuddinmahmud@gmail.com** · [LinkedIn](https://www.linkedin.com/in/sakib-mahamud-71bb57148/) · [X (@WhoSakibMahmud)](https://x.com/WhoSakibMahmud)
 
 ---
 
-### 🚀 Flagship Systems & Production Work
+### 🚀 Flagship Systems & Live Custom Domains
 
-| System | Stack | Highlights |
+| System | Stack | Live / Code & Highlights |
 | :--- | :--- | :--- |
-| **Comilla Tannery Ltd — Manufacturing ERP** | Next.js 16, React 19, TypeScript, Supabase/PostgreSQL, Tailwind v4 | Full vertical leather ERP: 8 SQL migrations, RLS & transactional RPCs, Realtime WebSockets, double-entry accounting, party *baki* ledgers, QR batch traceability, printable invoices & drum cards. |
-| **ICMAB Real-Time Voice AI Desk** | Next.js 16, LiveKit Cloud WebRTC, Python LiveKit Agents, OpenAI `gpt-live-1`, Neon Postgres | Two-way Bangla/English WebRTC Voice AI support agent with delegated FAQ/callback tooling, authenticated call-review dashboard & Blob-to-Postgres migration. |
+| **Jachai.ai — Autonomous Fact Verification** *(NSU Cyber Security Center)* | Next.js, Multi-Agent AI, Docker, Bangla NLP | [jachai.space](https://jachai.space) — Built with **Prof. Dr. Shazzad Hosain** (Dean, SEPS, NSU) & **Dr. Md Adnan Arefeen** (Asst. Prof., NSU). 11-gate deterministic verification state machine with cryptographic trace logging, Fact Ontology, 4-lane Neutrality by Design & dark-social auditing. |
+| **The Comilla Tannery Ltd — Manufacturing ERP** | Next.js 16, React 19, TypeScript, Supabase/PostgreSQL | [Live Demo](https://comilla-tannery-erp.vercel.app) — Full vertical leather ERP: 8 SQL migrations, RLS & transactional RPCs, Realtime WebSockets, double-entry accounting, party *baki* ledgers, QR batch traceability, printable invoices & drum cards. |
+| **ICMAB Real-Time Voice AI Desk** | Next.js 16, LiveKit Cloud WebRTC, Python Agents, OpenAI `gpt-live-1`, Neon | Two-way Bangla/English WebRTC Voice AI support agent with delegated FAQ/callback tooling, authenticated call-review dashboard & Blob-to-Postgres migration. |
 | **TEXPEON Autonomous B2B Pipeline** | Docker Compose, Python, n8n, SQLite, SMTP/IMAP, ReportLab | Self-hosted international apparel buyer discovery & compliance-gated outbound engine with IMAP reply/auto-reply classifier, PDF profile builder & live control dashboard. |
-| **ShikkhaBritti** ([Live](https://shikkhabritti.com/)) | Laravel 8, PHP 8.1, MySQL, Spatie RBAC, DomPDF | Live multi-tenant scholarship SaaS with tenant/mentor management, OTP verification, configurable billing, and automated monthly/yearly PDF statements. |
-| **Hridoya Bangladesh** ([Live](https://hridoyabangladesh.net/)) | Laravel 12, PHP 8.2, Vite, Three.js WebGL | Live scholarship & donor impact platform featuring custom `.glb` 3D WebGL logo animation and online application workflows. |
-| **NSU DB Certificate Course Portal** | Fastify 5, WebSockets, PostgreSQL, React 19, Docker | Interactive student course portal & sandboxed SQL playground covering PostgreSQL optimization, Supabase RLS, and `pgvector`/RAG. |
-| **SmartAdvisor NSU** ([Repo](https://github.com/realSakibUddinMahmud/SmartAdvisor-NSU-CSE327)) | Node.js, Next.js, Flutter, PostgreSQL 16, Redis 7, Playwright, Vitest | High-concurrency course advising engine with `SELECT ... FOR UPDATE` ACID seat locking, JWT/RBAC token blocklists, DAG prerequisite engine & CI/CD. |
-| **B2B Export Web Catalogues** ([FD Safety Live](https://fd-safety-providers.vercel.app/)) | Astro, React, Drizzle ORM, GSAP, FFmpeg | Multi-market export catalogues shipped on Vercel for FD Safety Providers (Japan/USA-EU/Korea), Salma Tannery, Fayad Import Export & BCRC Global Education. |
+| **ShikkhaBritti** | Laravel 8, PHP 8.1, MySQL, Spatie RBAC, DomPDF | [shikkhabritti.com](https://shikkhabritti.com) — Live multi-tenant scholarship SaaS with tenant/mentor management, OTP verification, configurable billing & automated PDF statements. |
+| **Hridoya Bangladesh** | Laravel 12, PHP 8.2, Vite, Three.js WebGL | [hridoyabangladesh.net](https://hridoyabangladesh.net) — Live scholarship & donor impact platform featuring custom `.glb` 3D WebGL logo animation and online applications. |
+| **B2B Export & Corporate Platforms** | Astro, Next.js 16, React, Drizzle ORM, GSAP, FFmpeg | [octellio.com](https://octellio.com) · [fdsafetyproviders.com](https://fdsafetyproviders.com) · [salmatannery.com](https://salmatannery.com) · [fayedexportimport.com](https://www.fayedexportimport.com) · [bcrcbd.com](https://www.bcrcbd.com) |
+| **NSU DB Course Portal & SmartAdvisor** | Fastify 5, WebSockets, PostgreSQL 16, Redis 7, Playwright CI | Sandboxed SQL playground portal (PostgreSQL RLS + `pgvector`/RAG) + [SmartAdvisor NSU](https://github.com/realSakibUddinMahmud/SmartAdvisor-NSU-CSE327) (`SELECT ... FOR UPDATE` ACID seat locking) + [FosholHaat](https://fosholhaat-web.vercel.app). |
 
 ---
 
-### 🔬 Applied AI & Clinical Data Research
+### 🔬 Cybersecurity, Medical AI & MedTech Research (North South University)
 
-- **T2DM Multi-Comorbidity AI Study (*IJMEDI* Submission `IJMEDI-S-26-00052` & Japan Conference Poster, 2026):** Built automated Python PDF extraction, clinical diagnosis normalization, and parsing-fidelity verification across **143,973 raw clinical files / 56,309 longitudinal EHR records** (funded by NSU, UNESCO-TWAS & MoST Bangladesh; multi-label ML & SHAP explainability).
-- **PromptArmor LLM Security Replication (`arXiv:2507.15219v1`) & Jachai.ai:** Modular Python/Pytest prompt-injection defense evaluation harness on AgentDojo + evidence-grounded autonomous fact-verification runtime.
-- **Bangla Dialysis & Clinical Data Pipelines:** IEC 60601 / ISO 13485 / DGDA medical-device research proposal + React/Three.js 3D demonstrator; automated Python extraction across 130 InBody 270 clinical PDFs; four-view mammography ML audit.
+- **NSU Cyber Security Center — Jachai.ai ([jachai.space](https://jachai.space)) & PromptArmor (`arXiv:2507.15219v1`):** Autonomous fact-verification research poster & live runtime with Prof. Dr. Shazzad Hosain & Dr. Md Adnan Arefeen + Python/Pytest PromptArmor prompt-injection defense replication harness on **AgentDojo**.
+- **T2DM Multi-Comorbidity AI Study (*IJMEDI* Submission `IJMEDI-S-26-00052` & Japan Conference Poster, 2026):** Automated Python PDF extraction, clinical diagnosis normalization & parsing-fidelity verification across **143,973 raw clinical files / 56,309 longitudinal EHR records** (funded by NSU, UNESCO-TWAS & MoST Bangladesh; 94.32% ROC-AUC, 92.38% LRAP on poster cohort).
+- **Bangla Dialysis & Clinical Pipelines:** IEC 60601 / ISO 13485 / DGDA regulatory feasibility dossier + [3D Web Demo](https://website-sigma-ivory-80.vercel.app); automated extraction of 130 InBody 270 PDFs; four-view mammography ML audit.
 
 ---
 
