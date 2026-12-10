@@ -5,7 +5,7 @@ Researcher @ **North South University Cyber Security Center** ([Jachai.ai](https
 
 - 🌐 **Official Portfolio & CV:** [sakibmahmud.site](https://sakibmahmud.site)
 - 🏢 **Company:** CEO at [Octellio](https://octellio.com) — Vertical ERPs, Voice AI Agents, n8n Pipelines & Export Web Platforms
-- 📫 **Reach me:** **sakibuddinmahmud@gmail.com** · [LinkedIn](https://www.linkedin.com/in/sakib-mahamud-71bb57148/) · [X (@WhoSakibMahmud)](https://x.com/WhoSakibMahmud)
+- 📫 **Reach me:** **sakibuddinmahmud@gmail.com** · [LinkedIn](https://www.linkedin.com/in/realsakibmahmud/) · [X (@WhoSakibMahmud)](https://x.com/WhoSakibMahmud)
 
 ---
 
